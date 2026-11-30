@@ -1,5 +1,5 @@
-<h1 align="center">Hi there, I'm Hassan Maher 👋</h1>
-<h3 align="center">  DevOps & Cloud Engineer | ☁️ 3x AWS Certified | 🎓 ECE Graduate</h3>
+<h1 align="center">Hi there, I'm Hassan Maher </h1>
+<h3 align="center">  DevOps & Cloud Engineer |  3x AWS Certified |  ECE Graduate</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hassan-maher-dev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
@@ -28,7 +28,7 @@
 
 ---
 
-### 🛠️ Technical Skills
+###  Technical Skills
 
 **Cloud & Infrastructure as Code (IaC)**
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
